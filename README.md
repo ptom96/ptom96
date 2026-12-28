@@ -1,5 +1,21 @@
 # 💫 About Me:
-1. I'm currently working on<br><br>rag-foundation, a RAG system I'm building from the ground up: chunking, pgvector retrieval, guardrails, corrective RAG and a containerized FastAPI service. Next stop: GCP Cloud Run.<br><br>2. I'm looking to collaborate on<br><br>Open-source RAG and agentic AI projects, especially ones focused on evaluation, retrieval quality or getting LLM apps into production.<br><br>3. I'm looking for help with<br><br>Best practices for CI/CD and observability in LLM applications. Feedback and code reviews on my RAG repo are always welcome.<br><br>4. I'm currently learning<br><br>Production LLM engineering: cloud deployment, CI/CD, RAG evaluation with Ragas, and MCP servers.<br><br>5. Ask me about<br><br>Taking computer vision models to production, Dataiku to Databricks migrations, uplift modeling, customer segmentation, and multi-agent systems with LangGraph.<br><br>6. Fun fact<br><br>I did my master's in robotics, then ended up teaching machines to recognize packages instead of building the robots that move them.
+👋 I'm a Senior Data Scientist with 7+ years of experience across computer vision, causal ML and GenAI. 🔭 I'm currently building [rag-foundation](https://github.com/ptom96/rag-foundation), a RAG system made from the ground up, with GCP Cloud Run as the next stop. 🌱 Along the way I'm learning production LLM engineering: cloud deployment, CI/CD, RAG evaluation with Ragas, and MCP servers. 🤝 I'd love to collaborate on open-source RAG and agentic AI projects, and I welcome code reviews and advice on LLM observability. 💬 Ask me about taking computer vision models to production, uplift modeling or multi-agent systems. ⚡ Fun fact: I did my master's in robotics, then ended up teaching machines to recognize packages instead of building the robots that move them.
+
+### 🚀 What I've built
+
+- 🔎 **RAG Foundation** (personal): pgvector retrieval with HNSW, chunking experiments, guardrails, corrective RAG and a containerized FastAPI service
+- 📦 **Package classification** (logistics): computer vision system taken to production and scaled from 1 to 9 package categories, then migrated from Dataiku to Azure Databricks
+- 🤖 **Multi-agent campaign recommender** (fintech): LangGraph prototype that won an internal innovation award
+- 🎯 **Campaign uplift modeling** (fintech): S-learner proof of concept for recommending marketing campaigns
+
+### 🛠️ Skills
+
+- **GenAI:** RAG, LangGraph, LangChain, Hugging Face, pgvector
+- **ML:** computer vision, causal uplift modeling, segmentation, NLP
+- **Data and MLOps:** Python, SQL, PySpark, Databricks, Dataiku, MLflow
+- **Cloud and backend:** Azure, GCP, FastAPI, PostgreSQL, Docker
+
+🏅 Google Cloud Certified Professional Machine Learning Engineer
 
 
 ## 🌐 Socials:
